@@ -1,0 +1,46 @@
+﻿@page
+@model LMS.Pages.DashboardModel
+@{
+    ViewData["Title"] = "Dashboard";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+</head>
+<body class="fac">
+    <header>
+        <nav>
+            <ul>
+                <li><a asp-page="/Index">Logout</a></li>
+               
+            </ul>
+        </nav>
+    </header>
+
+    <p style="color:red; font-size:20pt; margin-left:15vw; font-weight:bold">
+        Welcome, @Model.CurrentUser?.UserName
+    </p>
+
+    <p style="color:red; font-size:20pt; margin-left:15vw; font-weight:bold">Courses Assigned</p>
+
+    <div class="courses">
+        @foreach (var course in Model.Courses)
+        {
+            <div class="IT">
+                <div class="gallery">
+                    <a target="_blank" href="@course.ImageUrl">
+                        <img src="@course.ImageUrl" alt="@course.Title" width="50vw" height="80vh">
+                    </a>
+                    <div class="desc">@course.Title</div>
+                </div>
+            </div>
+        }
+    </div>
+</body>
+</html>

@@ -1,0 +1,54 @@
+﻿@page
+@model LMS.Pages.ContactModel
+@{
+
+
+    Layout = null; // Disable shared layout to preserve design
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+</head>
+<body class="con">
+    <div class="containercon">
+        <header>
+            <nav>
+                <ul class="conlist">
+                    <li><a asp-page="/Index">Home</a></li>
+                    <li><a asp-page="/Courses">Courses Offered</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <p style="text-align:center; color:red; font-weight:bold; font-size:20px">Contact Information</p>
+
+    <div class="descriptioncon">
+        <form method="post">
+            <div>
+                <label for="fname">Name</label>
+                <input type="text" id="fname" name="Name" />
+            </div>
+            <div>
+                <label for="email">Email</label>
+                <input type="text" id="email" name="Email"  />
+            </div>
+            <div>
+                <input type="submit" value="Submit" class="button" />
+            </div>
+        </form>
+
+        @if (!string.IsNullOrEmpty(Model.StatusMessage))
+        {
+            <p style="text-align:center; color:green; font-weight:bold; margin-top:10px;">
+                @Model.StatusMessage
+            </p>
+        }
+    </div>
+</body>
+</html>

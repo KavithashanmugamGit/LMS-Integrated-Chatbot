@@ -1,0 +1,245 @@
+body {
+  background-image: url("/images/HomepageBackground.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  color:white;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  flex-direction: row;
+}
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: red;
+  text-align: left;
+  padding: 20px 10px;
+  margin-left: 15vw;
+  text-decoration: none;
+  font-style: bold;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+li a:hover {
+  background-color: white;
+}
+
+.button {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.logo {
+  float: left;
+}
+
+.container {
+  width: 100vw;
+  overflow: auto;
+  text-align: center;
+  display: flex;
+  height: 50vh;
+  justify-content: center;
+  align-items: center;
+}
+
+.container div {
+  width: 100vw;
+  float: left;
+  text-align: center;
+  padding: 50px;
+  font-size: larger;
+  margin-right: 70px;
+}
+
+.description {
+  overflow: auto;
+  width: auto;
+  height: 50vh;
+  display: flex;
+  margin-left:15vw;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.description div {
+  width: 33%;
+  float: left;
+  text-align: justify;
+}
+
+.fac{
+ background-image:url("/images/coursebackground.png");
+ display:flex;
+ width:100vw;
+}
+
+.courses{
+  display: flex;
+  width:100vw;
+  justify-content: space-evenly;
+  height:50vh;
+  color:red;
+
+}
+.coursesoffered{
+  display: flex;
+  width:100vw;
+  justify-content: space-evenly;
+  height:80vh;
+  color:red;
+
+}
+
+.cor{
+ background-image:url("/images/coursebackground.png");
+ display:flex;
+ width:100vw;
+ height:130vh;
+}
+
+.con{
+ background-image:url("/images/coursebackground.png");
+ display:flex;
+ width:100vw;
+ height:130vh;
+}
+
+.containercon {
+  width: 100vw;
+  overflow: auto;
+  text-align: center;
+  display: flex;
+  height: 60vh;
+ background-image: url("/images/HomepageBackground.png");
+
+}
+
+.conlist li a {
+  display: block;
+  color: red;
+  text-align: left;
+  text-decoration: none;
+  font-style: bold;
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+}
+
+.conlist li a:hover {
+  background-color: white;
+}
+
+.about{
+ background-image:url("/images/coursebackground.png");
+ display:flex;
+flex-direction:row;
+ height:100vh;
+}
+.containerabout {
+
+  text-align: center;
+  display: flex;
+  height: 100vh;
+  background-image: url("/images/HomepageBackground.png");
+   background-size: cover;
+background-repeat: no-repeat;
+}
+
+.aboutdes{
+display: flex;
+  justify-content: center;
+  margin-left:15vw;
+  align-items: center;
+  color:black;
+  margin-right:15vw;
+  text-align:justify;
+  flex-direction:column;
+	
+}
+
+.descriptioncon {
+  overflow: auto;
+  width: 100vw;
+  height: 40vh;
+  display: flex;
+ 
+  justify-content: space-around;
+  align-items: center;
+
+gap:10vw;
+  
+}
+
+.descriptioncon div {
+  width: 80%;
+  float: right;
+  text-align: justify;
+  display:flex;
+  gap:10vw;
+  color:red;
+  margin-top:5vh;
+}
+
+
+.IT{
+  display:flex;
+  
+  justify-content: center;
+  height:60vh;
+  align-items: center;
+  flex-direction: column;
+  color:red;
+  width:50vw;
+}
+
+.other{
+  display:flex;
+  border:8px solid black;
+  justify-content:center;
+  height:80vh;
+  align-items: center;
+  flex-direction: column;
+  color:red;
+}
+
+div.gallery {
+  margin: 5px;
+  border: 1px solid #ccc;
+  float: left;
+  width: 30vw;
+}
+
+div.gallery:hover {
+  border: 1px solid #777;
+}
+
+div.gallery img {
+  width: 100%;
+  height: auto;
+}
+
+div.desc {
+  padding: 15px;
+  text-align: center;
+}

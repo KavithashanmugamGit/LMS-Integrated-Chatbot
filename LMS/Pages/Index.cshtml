@@ -1,0 +1,48 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home";
+    Layout = null;
+
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+  
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+               
+                <li><a asp-page="/Courses">Courses Offered</a></li>
+                <li><a asp-page="/Contact">Contact Us</a></li>
+                
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <div class="about1">
+            <article>
+                <h2>LMS</h2>
+                <h1>
+                    Hope University
+                </h1>
+            </article>
+        </div>
+    </div>
+    <div class="description">
+        <div>
+            <a asp-area="Identity" asp-page="/Account/Login"><button class="button">Login</button></a>
+    </div>
+    <div>
+        <a asp-page="/Aboutus"><button class="button">About Us</button></a>
+    </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,35 @@
+﻿@page
+@model LMS.Pages.Index1Model
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us</title>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+</head>
+<body class="about">
+    <div class="containerabout">
+        <header>
+            <nav>
+                <ul>
+                    <li><a asp-page="/Index">Home</a></li>
+                    <li><a asp-page="/Courses">Courses</a></li>
+                </ul>
+            </nav>
+        </header>
+    </div>
+
+    <div class="aboutdes">
+        <h2>Hope University</h2>
+        <p>
+            Established in 1948, Hope University has long been a home to critical thinking, progressive education and a conscientious community.
+            This private non-profit university is committed to pushing positive change and creating a caring world for everyone.
+        </p>
+    </div>
+</body>
+</html>

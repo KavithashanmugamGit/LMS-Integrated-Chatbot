@@ -1,0 +1,37 @@
+﻿@page
+@model LMS.Areas.Identity.Pages.Account.LoginModel
+@{
+    Layout = null; // No layout to preserve static design
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login - LMS</title>
+    <link rel="stylesheet" href="~/css/style.css" />
+</head>
+<body class="login-page">
+    <div class="containercon" style="height:100vh; justify-content:center; align-items:center; flex-direction:column;">
+        <h2 style="color:red; text-align:center; margin-bottom:30px;">Login to LMS</h2>
+
+        <form method="post" style="display:flex; flex-direction:column; gap:15px; width:300px;">
+            <div>
+                <label for="username" style="color:red;">Username</label>
+                <input type="text" name="Input.UserName" id="username" required class="input-field" />
+            </div>
+            <div>
+                <label for="password" style="color:red;">Password</label>
+                <input type="password" name="Input.Password" id="password" required class="input-field" />
+            </div>
+            <div>
+                <input type="submit" value="Login" class="button" />
+            </div>
+            <div style="color:red; text-align:center;">
+                @Model.ErrorMessage
+            </div>
+        </form>
+    </div>
+</body>
+</html>

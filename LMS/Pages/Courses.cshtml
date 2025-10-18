@@ -1,0 +1,69 @@
+﻿@page
+@model LMS.Pages.CoursesModel
+@{
+    Layout = null;
+}
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Courses Offered</title>
+    <link rel="stylesheet" href="~/css/style.css" asp-append-version="true" />
+</head>
+<body class="cor">
+    <header>
+        <nav>
+            <ul>
+                <li><a asp-page="/Index">Home</a></li>
+                <li><a asp-page="/Contact">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <p style="color:red; font-size:20pt; margin-left:15vw; font-weight:bold"> Courses Offered </p>
+
+    <div class="coursesoffered">
+
+        <div class="Other">
+            <div class="gallery">
+                <a target="_blank" href="/images/datamodelling.png">
+                    <img src="/images/datamodelling.png" alt="Unit 5" width="50vw" height="80vh">
+                </a>
+                <div class="desc">
+                    <h2>BTEC Level 3 Information Technology</h2>
+                    <h4>The BTEC Level 3 in Information Technology is a practical, career-focused qualification designed to provide students with the knowledge and skills required to succeed in the fast-growing IT industry. This program offers a balance of theoretical understanding and hands-on experience, preparing learners for both higher education and employment.</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="Other">
+            <div class="gallery">
+                <a target="_blank" href="/images/Business.png">
+                    <img src="/images/Business.png" alt="Business" width="50vw" height="80vh">
+                </a>
+                <div class="desc">
+                    <h2>BTEC Level 3 Business</h2>
+                    <h4>The BTEC Level 3 in Business is a practical, work-related qualification designed to provide students with the essential knowledge, skills, and experience needed to succeed in the dynamic world of business. This program combines academic learning with real-world applications, preparing learners for higher education or direct entry into employment.</h4>
+                </div>
+            </div>
+        </div>
+
+        <div class="Other">
+            <div class="gallery">
+                <a target="_blank" href="/images/travel.png">
+                    <img src="/images/travel.png" alt="Travel" width="50vw" height="80vh">
+                </a>
+                <div class="desc">
+                    <h2>BTEC Level 3 Travel and Tourism</h2>
+                    <h4>The BTEC Level 3 in Travel and Tourism is a vocational qualification that prepares students for an exciting career in one of the world’s fastest-growing industries. The program provides a strong foundation in the principles of travel, tourism, and hospitality while developing the practical skills needed to thrive in this dynamic sector.</h4>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
