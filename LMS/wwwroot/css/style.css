@@ -150,32 +150,34 @@ li a:hover {
   background-color: white;
 }
 
-.about{
- background-image:url("/images/coursebackground.png");
- display:flex;
-flex-direction:row;
- height:100vh;
+
+.about {
+	background-image: url("/images/coursebackground.png");
+	display: flex;
+	flex-direction: row;
+	height: 100vh;
+	border:4px red solid;
 }
+
 .containerabout {
-
-  text-align: center;
-  display: flex;
-  height: 100vh;
-  background-image: url("/images/HomepageBackground.png");
-   background-size: cover;
-background-repeat: no-repeat;
+	text-align: center;
+	display: flex;
+	height: 100vh;
+	background-image: url("/images/HomepageBackground.png");
+	background-size: cover;
+	background-repeat: no-repeat;
+	border:2px red solid;
 }
 
-.aboutdes{
-display: flex;
-  justify-content: center;
-  margin-left:15vw;
-  align-items: center;
-  color:black;
-  margin-right:15vw;
-  text-align:justify;
-  flex-direction:column;
-	
+.aboutdes {
+	display: flex;
+	justify-content: center;
+	margin-left: 15vw;
+	align-items: center;
+	color: black;
+	margin-right: 15vw;
+	text-align: justify;
+	flex-direction: column;
 }
 
 .descriptioncon {
@@ -242,4 +244,11 @@ div.gallery img {
 div.desc {
   padding: 15px;
   text-align: center;
+}
+
+
+
+.chatbot{
+	text-align:right;
+
 }
