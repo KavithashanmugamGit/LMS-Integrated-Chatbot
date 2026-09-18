@@ -53,4 +53,3 @@ http://127.0.0.1:5000
 The ASP.NET Core LMS application can then be started from Visual Studio.
 
 
-T
